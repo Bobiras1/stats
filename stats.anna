@@ -1,0 +1,13 @@
+# stats.anna
+nums := [3, 7, 1, 9, 4]
+count := len(nums)
+_sum := sum(nums)         # underscore name to avoid printing accidentally
+mean := _sum / count
+squared := [x*x for x in nums]
+max_val := max(nums)
+
+print "count:", count
+print "sum:", _sum
+print "mean:", mean
+print "squared:", squared
+print "max:", max_val
